@@ -310,3 +310,5 @@ V6.26 — Restore V6.24 main official-black visual hierarchy. Apply #3B0B00 only
 
 V6.27 — OFFICIAL BLACK SURFACE CORRECTION
 Hero and header background: official Black #180B00; tiny top strip Dark Red #3B0B00. Roadmap and dark gray section/card surfaces reset to official Black #180B00. Primary Red #A70000 and existing page layout unchanged.
+
+V6.30: Converted site black and dark neutral fills to true black #000000. McPherson Dark Red #3B0B00 stays intact.

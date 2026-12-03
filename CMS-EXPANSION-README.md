@@ -1,14 +1,11 @@
-# Red Riot Racing V6.26 — official-black foundation and dark-red accents
+# Red Riot Racing V6.29 — Homepage hero correction
 
-This full-site safe-swap release starts from **V6.24**, not the automatic alternating backgrounds from V6.25.
+Changes from V6.28:
+- Homepage hero background is true black `#000000`, including its inset brand panel.
+- The dark red top strip `#3B0B00` and all other backgrounds, text, accent colors, layouts, images and CMS content remain unchanged.
+- HTML asset query versions updated to `v=6.29` to avoid stale caching.
 
-- Main website background, navigation, footer, hero, and dark content sections: **McPherson College official black #180B00**.
-- Deliberate accent bands (sponsor teaser, social band and narrow hero stripe): **official dark red #3B0B00**.
-- Primary college red **#A70000**, white/light sections, original fonts, images, logo artwork, CMS data formats, website layouts, and content are retained.
-- No JavaScript auto-alternation; no random dark-red sections or inverted background colors.
-- HTML references versioned assets `?v=6.26` to avoid stale CSS.
+Install using `INSTALL-V5-PREVIEW.command` on `redesign-preview`. The installer backs up the repository and preserves current data and media.
 
-Run `INSTALL-V5-PREVIEW.command` from this directory while on `redesign-preview` in GitHub Desktop. The installer backs up the repository and preserves your existing `red-riot-racing/data`, `media`, and `.pages.yml`.
-
-
-V6.27: Hero, roadmap and dark-gray section backgrounds changed to official McPherson Black (#180B00). Thin top strip remains Dark Red (#3B0B00). No content or layout changes.
+## V6.30 colors
+All site black (`#180B00`) is replaced with true black (`#000000`). Other dark neutral backgrounds and gradients have been made true black. McPherson Dark Red (`#3B0B00`) stays unchanged, as do McPherson Red (`#A70000`), all logos, CMS and page layout.
