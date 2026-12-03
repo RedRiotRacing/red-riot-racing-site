@@ -9,3 +9,6 @@ This full-site safe-swap release starts from **V6.24**, not the automatic altern
 - HTML references versioned assets `?v=6.26` to avoid stale CSS.
 
 Run `INSTALL-V5-PREVIEW.command` from this directory while on `redesign-preview` in GitHub Desktop. The installer backs up the repository and preserves your existing `red-riot-racing/data`, `media`, and `.pages.yml`.
+
+
+V6.27: Hero, roadmap and dark-gray section backgrounds changed to official McPherson Black (#180B00). Thin top strip remains Dark Red (#3B0B00). No content or layout changes.

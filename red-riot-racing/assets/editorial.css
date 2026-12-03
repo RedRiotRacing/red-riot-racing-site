@@ -680,3 +680,28 @@ html, body { background:#180B00; }
 .rr-v5-hero, .machine-section, .rr-v6-story { background:#180B00 !important; }
 /* Dark red is limited to deliberate, repeatable accent bands. */
 .rr-v5-sponsor-teaser, .rr-v52-social-section, .rr-v5-stripe { background:#3B0B00 !important; }
+
+
+/* V6.27 — Official McPherson Black: remove remaining blue/charcoal gray
+   backgrounds from the hero, roadmap, and dark content surfaces. The top
+   micro-strip retains official Dark Red. Existing red artwork/CTAs unaffected. */
+:root{--black:#180B00;--ink:#180B00;--charcoal:#180B00;--mid:#180B00}
+html,body,.site-nav,.footer{background-color:#180B00!important}
+/* Tiny top line only: official dark red. Header and main hero are black. */
+.top-strip{background:#3B0B00!important}
+.hero,.rr-v5-hero,.rr-v56-mission,.rr-v6-story,.road,.machine-section,
+.page-hero,.partner-section,.timeline-page,.leadership-section,
+.rr-v51-roster-section,.updates-section{background:#180B00!important}
+/* Clean, official-black backgrounds instead of charcoal cards and boxes. */
+.rr-v5-hero-side,.rr-v5-packet-box,.rr-v52-featured,
+.rr-v52-nav-social .rr-v52-social-link,.road-placeholder,.machine-bay,
+.empty-bay,.portrait-card,.portrait-space,.product-space,
+.rr-v51-portrait-monogram,.sponsor-tile,.tier-logo-placeholder,
+.feed-wrap,.update-item,.note-panel,.rr-v53-merch-group .rr-v52-merch-item,
+.rr-v53-merch-group .rr-v52-merch-visual{background:#180B00!important}
+/* The existing geometric effects remain subtle, with a neutral official-black base. */
+.rr-v5-hero::before,.rr-v56-mission::before{background-color:transparent}
+/* Accent sections stay restricted to intentionally selected areas. */
+.rr-v5-sponsor-teaser,.rr-v52-social-section,.rr-v5-stripe{background:#3B0B00!important}
+/* Slightly improve roadmap index readability on official black. */
+.road .step-num{color:#808080}
