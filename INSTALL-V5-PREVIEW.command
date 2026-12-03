@@ -16,7 +16,7 @@ fi
 if [[ -n "$(git status --porcelain)" ]]; then
   osascript -e 'display alert "Uncommitted changes" message "Commit or stash any current changes in GitHub Desktop first. Nothing changed."'; exit 1
 fi
-BACKUP="$HOME/Desktop/Red-Riot-Racing-Pre-V624-$(date +%Y%m%d-%H%M%S).zip"
+BACKUP="$HOME/Desktop/Red-Riot-Racing-Pre-V625-$(date +%Y%m%d-%H%M%S).zip"
 /usr/bin/ditto -c -k --sequesterRsrc "$REPO" "$BACKUP"
 TMP="$(mktemp -d)"
 trap 'rm -rf "$TMP"' EXIT

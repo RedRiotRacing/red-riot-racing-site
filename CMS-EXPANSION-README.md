@@ -1,8 +1,10 @@
-# Red Riot Racing V6.24 — College Logo Update
+# V6.25 — McPherson official black and dark-red alternation
 
-- Replaced only the isolated M in the **home-page hero kicker** with the approved full McPherson College transparent PNG lockup.
-- The white letter M and red square are preserved in the artwork; the outside background is transparent.
-- Other college logos on the About, Sponsors and footer sections remain unchanged.
-- All page layouts, text, CMS data and existing dark gray backgrounds are unchanged.
-- Updated HTML asset versions to 6.24 to help browsers retrieve the new layout and graphic.
-- Run `INSTALL-V5-PREVIEW.command` from the extracted package on the `redesign-preview` Git branch. The installer backs up and preserves existing CMS JSON and media.
+Changes from V6.24:
+- Alternating full-width site section backgrounds: official McPherson Black `#180B00` and official Dark Red `#3B0B00`.
+- Top navigation, body, and footer use official black.
+- Primary red branding (`#A70000`), red promotional banners, official logos, site typography, layouts and CMS data remain unchanged.
+- Nested feature panels alternate contrasting dark red/black backgrounds.
+- Asset cache references updated to V6.25.
+
+Use the included safe-swap installer on `redesign-preview`; it backs up the repo and preserves existing CMS JSON and media files.
