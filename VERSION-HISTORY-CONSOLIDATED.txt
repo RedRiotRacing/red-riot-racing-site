@@ -305,4 +305,4 @@ Important: The uploaded palette's Dark Red RGB and hex did not agree exactly; us
 V6.24 — Replaced home-page isolated M mark with user-approved transparent full McPherson College logo, white M preserved in red square. Other pages unchanged.
 
 
-V6.25: Alternating official Black #180B00 and Dark Red #3B0B00 across major page sections; preserve primary red #A70000 and existing layout.
+V6.26 — Restore V6.24 main official-black visual hierarchy. Apply #3B0B00 only to sponsor teaser, social band, and narrow hero stripe; do not auto-alternate sections.

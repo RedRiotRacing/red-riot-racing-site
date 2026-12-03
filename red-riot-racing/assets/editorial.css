@@ -670,23 +670,13 @@ body{background:var(--black);color:var(--white)}
 @media(max-width:560px){.rr-v64-college-mark.rr-v624-college-lockup{width:clamp(130px,38vw,178px)}}
 
 
-/* V6.25 — McPherson College's official two-tone dark palette.
-   Page sections alternate PMS Black 6 (#180B00) and PMS 4975 (#3B0B00).
-   Keep the team's primary red (#A70000) brand banners and logo artwork unchanged. */
+/* V6.26 — Official-black foundation, dark-red accents ONLY.
+   Restores V6.24's visual hierarchy. No automated alternating sections,
+   and no background changes to primary-red CTAs, white sections, or logos. */
 :root { --black:#180B00; --school-dark-red:#3B0B00; }
-html,body { background:#180B00 !important; }
-.top-strip,.site-nav,.footer {background:#180B00 !important;}
-/* Higher specificity defeats historical V4/V5 section-background declarations. */
-#root > section.rr-v625-bg-black {background:#180B00 !important;}
-#root > section.rr-v625-bg-darkred {background:#3B0B00 !important;}
-#root > div.rr-v625-bg-black {background:#180B00 !important;}
-#root > div.rr-v625-bg-darkred {background:#3B0B00 !important;}
-/* Interior panels are deliberately darker than the dark-red surrounding sections. */
-#root > section.rr-v625-bg-darkred .rr-v5-packet-box,
-#root > section.rr-v625-bg-darkred .rr-v5-hero-side,
-#root > section.rr-v625-bg-darkred .note-panel,
-#root > section.rr-v625-bg-darkred .rr-v52-featured {background:#180B00 !important;}
-#root > section.rr-v625-bg-black .rr-v5-packet-box,
-#root > section.rr-v625-bg-black .rr-v5-hero-side,
-#root > section.rr-v625-bg-black .note-panel,
-#root > section.rr-v625-bg-black .rr-v52-featured {background:#3B0B00 !important;}
+html, body { background:#180B00; }
+.top-strip, .site-nav, .footer { background:#180B00 !important; }
+/* Core dark areas remain in McPherson College's official Black 6. */
+.rr-v5-hero, .machine-section, .rr-v6-story { background:#180B00 !important; }
+/* Dark red is limited to deliberate, repeatable accent bands. */
+.rr-v5-sponsor-teaser, .rr-v52-social-section, .rr-v5-stripe { background:#3B0B00 !important; }
