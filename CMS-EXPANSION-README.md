@@ -9,3 +9,9 @@ Install using `INSTALL-V5-PREVIEW.command` on `redesign-preview`. The installer 
 
 ## V6.30 colors
 All site black (`#180B00`) is replaced with true black (`#000000`). Other dark neutral backgrounds and gradients have been made true black. McPherson Dark Red (`#3B0B00`) stays unchanged, as do McPherson Red (`#A70000`), all logos, CMS and page layout.
+
+## V6.31 restrained dark-red accents
+- Site-wide true-black surfaces remain `#000000`.
+- Official McPherson Dark Red `#3B0B00` adds a 9px bottom stripe on inner page heroes, note-panel backgrounds, and a soft wash on selected roadmap, leadership and merchandise headings.
+- No added gradients on the homepage hero, major page backgrounds, navigation or footer.
+- No changes to the primary red `#A70000`, original official logos, content, layouts, or CMS data.

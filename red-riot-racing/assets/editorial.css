@@ -703,3 +703,20 @@ html,body,.site-nav,.footer,.hero.rr-v5-hero,.rr-v56-mission,.rr-v6-story,
 /* V6.30: true-black (#000000) site surfaces; approved dark red (#3B0B00) remains unchanged. */
 :root{--black:#000000;--ink:#000000;--charcoal:#000000;--mid:#000000}
 html,body{background:#000000}
+
+
+/* V6.31 — restrained McPherson Dark Red accents on interior pages.
+   True black remains the base; primary red (#A70000) and all layout geometry remain unchanged. */
+/* A thin accent at the bottom of interior page heroes (not the homepage hero). */
+.page-hero { box-shadow: inset 0 -9px 0 #3B0B00; }
+/* A purposeful accent on informational note panels across About, Sponsors, and Merch. */
+.note-panel { background: #3B0B00 !important; }
+/* Subtle alternating red only inside selected roadmap milestones. */
+.timeline-page .timeline-row:nth-child(even) {
+  background: linear-gradient(90deg, rgba(59,11,0,.8) 0%, rgba(59,11,0,0) 85%);
+}
+/* Soft red accents behind selected secondary section headings. */
+.rr-v51-division-title,
+.rr-v53-merch-group:nth-child(even) .rr-v53-merch-group-heading {
+  background: linear-gradient(90deg, rgba(59,11,0,.86), rgba(59,11,0,0) 78%);
+}
