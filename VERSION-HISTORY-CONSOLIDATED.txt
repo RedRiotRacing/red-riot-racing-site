@@ -274,3 +274,32 @@ V6.19: Adjusted desktop school heading font size from clamp(19px,1.9vw,32px) to 
 V6.20 — Enlarged McPHERSON / COLLEGE. heading desktop font size only, preserving BY and paragraph placement.
 
 V6.21 — Restored actual V6.5 fourth-story HTML and CSS; centered official McPherson College logo beneath foundation paragraph; updated asset cache references.
+RED RIOT RACING — OFFICIAL MCPHERSON COLLEGE BRAND PALETTE (V6.23)
+
+Supplied by the user on December 2, 2026.
+
+PRIMARY
+McPherson Red: #A70000
+Dark Red: #3B0B00
+White: #FFFFFF
+Black: #180B00
+
+TONAL
+Gray: #808080
+Warm gray: #B0AAA1
+Light gray: #E8E8E8
+
+Implementation:
+- Replaced custom red accents (including hard-coded reds and tinted gradients) with official McPherson Red.
+- Replaced dark red accents/hover tones with official Dark Red.
+- Updated CSS theme black and white tokens to official Black and White.
+- Updated text-muted and select light-neutral tones to official warm/light gray.
+- Preserved all existing dark gray/charcoal surfaces, borders, and section treatments as requested.
+- Left original image and logo artwork, sponsorship tier gold/silver/platinum colors, all layout, copy and CMS config untouched.
+- Asset query versions updated to v=6.23.
+- Installer preserves existing repository data and media.
+
+Important: The uploaded palette's Dark Red RGB and hex did not agree exactly; used its explicitly labeled HEX #3B0B00.
+
+
+V6.24 — Replaced home-page isolated M mark with user-approved transparent full McPherson College logo, white M preserved in red square. Other pages unchanged.

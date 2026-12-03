@@ -1,13 +1,8 @@
-# Red Riot Racing V6.22 — V6.5 Layout Restoration
+# Red Riot Racing V6.24 — College Logo Update
 
-The fourth story row on the About page has been restored directly from **V6.5**:
-
-- **BY McPHERSON / COLLEGE.** heading occupies the left column with the original V6.5 typography and spacing.
-- **04 / OUR FOUNDATION** and the supplied paragraph occupy the right column, unchanged.
-- The official white McPherson College logo appears **centered beneath the paragraph in that right column**, linked to the college website.
-- The first three Rs and all other pages/content are unchanged.
-- The consolidated README and version notes remain in the root of the ZIP.
-
-Use the included `INSTALL-V5-PREVIEW.command` on the `redesign-preview` branch. It preserves your current repository CMS data and uploaded media.
-
-V6.22: Official McPherson College logo moved below the fourth story row, centered across the full page width; original V6.5 heading and paragraph columns unchanged.
+- Replaced only the isolated M in the **home-page hero kicker** with the approved full McPherson College transparent PNG lockup.
+- The white letter M and red square are preserved in the artwork; the outside background is transparent.
+- Other college logos on the About, Sponsors and footer sections remain unchanged.
+- All page layouts, text, CMS data and existing dark gray backgrounds are unchanged.
+- Updated HTML asset versions to 6.24 to help browsers retrieve the new layout and graphic.
+- Run `INSTALL-V5-PREVIEW.command` from the extracted package on the `redesign-preview` Git branch. The installer backs up and preserves existing CMS JSON and media.
