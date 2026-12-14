@@ -2,30 +2,63 @@
   {
     "name": "Michael McCarthy",
     "role": "President ",
-    "image": "/media/img9089.jpeg"
+    "image": "/media/img9089.jpeg",
+    "visible": true
   },
   {
     "name": "Luke Wood",
     "role": "Vice President ",
-    "image": "/media/headshotlw-1.jpeg"
+    "image": "/media/headshotlw-1.jpeg",
+    "visible": true
   },
   {
     "name": "Jake McGovern",
     "role": "Head of Business ",
-    "image": "/media/unknown-4.png"
+    "image": "/media/unknown-4.png",
+    "visible": true
   },
   {
     "name": "Braeden Seidenberg",
     "role": "Social Media Lead",
-    "image": "/media/img-5191.jpeg"
+    "image": "/media/img-5191.jpeg",
+    "visible": true
   },
   {
     "name": "Anthony Feldhake",
     "role": "Budget Lead ",
-    "image": "/media/img-20261118-2054383.jpeg"
+    "image": "/media/img-20261118-2054383.jpeg",
+    "visible": true
   },
   {
     "name": "Luke Magli",
-    "role": "Sponsorship Lead"
+    "role": "Sponsorship Lead",
+    "visible": true
+  },
+  {
+    "name": "James Weller",
+    "role": "Vehicle Dynamics Lead",
+    "image": "/media/caa68934-eabd-4b2c-a781-20784c060b99.jpeg",
+    "visible": true
+  },
+  {
+    "name": "Jack Tadsen",
+    "role": "Electrical Lead",
+    "image": "/media/image1.jpeg",
+    "visible": true
+  },
+  {
+    "name": "Isaac Neidzielski",
+    "role": "Chassis and Suspension Lead",
+    "visible": true
+  },
+  {
+    "name": "Gabe Prentice",
+    "role": "Design and CAD Lead",
+    "visible": true
+  },
+  {
+    "name": "Jackson Strecker",
+    "role": "Powertrain Lead",
+    "visible": true
   }
 ]
