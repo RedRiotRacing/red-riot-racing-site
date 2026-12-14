@@ -16,7 +16,7 @@ fi
 if [[ -n "$(git status --porcelain)" ]]; then
   osascript -e 'display alert "Uncommitted changes" message "Commit or stash any current changes in GitHub Desktop first. Nothing changed."'; exit 1
 fi
-BACKUP="$HOME/Desktop/Red-Riot-Racing-Pre-V622-$(date +%Y%m%d-%H%M%S).zip"
+BACKUP="$HOME/Desktop/Red-Riot-Racing-Pre-V633-$(date +%Y%m%d-%H%M%S).zip"
 /usr/bin/ditto -c -k --sequesterRsrc "$REPO" "$BACKUP"
 TMP="$(mktemp -d)"
 trap 'rm -rf "$TMP"' EXIT
@@ -27,6 +27,93 @@ if [[ -d "$REPO/red-riot-racing/media" ]]; then /usr/bin/ditto "$REPO/red-riot-r
 # Overlay original existing CMS files onto fresh site, keeping newly introduced merch-products.json
 /usr/bin/ditto "$TMP/preserved/data" "$REPO/red-riot-racing/data"
 if [[ -d "$TMP/preserved/media" ]]; then /usr/bin/ditto "$TMP/preserved/media" "$REPO/red-riot-racing/media"; fi
+# Add the position visibility file for existing repos without modifying current leadership JSON.
+if [[ ! -f "$REPO/red-riot-racing/data/leadership-visibility.json" ]]; then
+  /usr/bin/ditto "$SOURCE/data/leadership-visibility.json" "$REPO/red-riot-racing/data/leadership-visibility.json"
+fi
+# Expose individual visibility toggles in Pages CMS without replacing other CMS configuration.
+if ! grep -q '^[- ]*name: leadership_visibility$' "$REPO/.pages.yml"; then
+cat >> "$REPO/.pages.yml" <<'YAML'
+
+- name: leadership_visibility
+  label: Leadership — Show or hide positions
+  type: file
+  path: red-riot-racing/data/leadership-visibility.json
+  format: json
+  fields:
+  - name: president
+    label: Show President
+    type: boolean
+    default: true
+  - name: vice_president
+    label: Show Vice President
+    type: boolean
+    default: true
+  - name: chassis_and_suspension_lead
+    label: Show Chassis and Suspension Lead
+    type: boolean
+    default: true
+  - name: powertrain_lead
+    label: Show Powertrain Lead
+    type: boolean
+    default: true
+  - name: electrical_lead
+    label: Show Electrical Lead
+    type: boolean
+    default: true
+  - name: manufacturing_and_fabrication_lead
+    label: Show Manufacturing and Fabrication Lead
+    type: boolean
+    default: true
+  - name: vehicle_dynamics_lead
+    label: Show Vehicle Dynamics Lead
+    type: boolean
+    default: true
+  - name: design_and_cad_lead
+    label: Show Design and CAD Lead
+    type: boolean
+    default: true
+  - name: safety_and_technical_inspection_lead
+    label: Show Safety and Technical Inspection Lead
+    type: boolean
+    default: true
+  - name: head_of_business
+    label: Show Head of Business
+    type: boolean
+    default: true
+  - name: social_media_lead
+    label: Show Social Media Lead
+    type: boolean
+    default: true
+  - name: sponsorship_lead
+    label: Show Sponsorship Lead
+    type: boolean
+    default: true
+  - name: budget_lead
+    label: Show Budget Lead
+    type: boolean
+    default: true
+YAML
+fi
+# Allow per-entry visibility for custom/additional leadership positions.
+# Existing roster content is preserved; custom entries without this field remain displayed.
+# Add the optional additional-roster entry visibility switch to an existing CMS schema.
+if grep -q '^- name: leadership$' "$REPO/.pages.yml" && ! grep -q 'label: Display this additional roster entry' "$REPO/.pages.yml"; then
+  awk '
+    /^- name: leadership$/ { inside=1 }
+    inside && /^- name: / && $0 !~ /leadership/ { inside=0 }
+    inside && /^  - name: order$/ { seen_order=1 }
+    { print }
+    inside && seen_order && /^    type: number$/ {
+      print "  - name: visible"
+      print "    label: Display this additional roster entry"
+      print "    type: boolean"
+      print "    default: true"
+      seen_order=0
+    }
+  ' "$REPO/.pages.yml" > "$TMP/leadership-pages.yml"
+  cp "$TMP/leadership-pages.yml" "$REPO/.pages.yml"
+fi
 # Add new merchandise collection CMS editor without discarding the current expanded CMS edits.
 if ! grep -q '^[- ]*name: merch_products$' "$REPO/.pages.yml"; then
 cat >> "$REPO/.pages.yml" <<'YAML'
@@ -80,7 +167,7 @@ cat >> "$REPO/.pages.yml" <<'YAML'
     type: text
 YAML
 fi
-# V6.22: retain the V6.5 behavior and add the fourth description editor without replacing user's existing .pages.yml or JSON.
+# V6.23: retain the V6.5 behavior and add the fourth description editor without replacing user's existing .pages.yml or JSON.
 # If editor_three_rs exists, insert the new field directly after the Racing field.
 if grep -q 'name: editor_three_rs' "$REPO/.pages.yml" && ! grep -q 'name: by_mcpherson_college' "$REPO/.pages.yml"; then
   awk '
@@ -97,4 +184,4 @@ if grep -q 'name: editor_three_rs' "$REPO/.pages.yml" && ! grep -q 'name: by_mcp
   ' "$REPO/.pages.yml" > "$TMP/pages-updated.yml"
   cp "$TMP/pages-updated.yml" "$REPO/.pages.yml"
 fi
-osascript -e 'display dialog "V6.22 preview installed on redesign-preview. Current content, sponsors, leadership, updates and media were preserved. Your emergency backup is on the Desktop. Review in GitHub Desktop before committing." buttons {"OK"} default button "OK"'
+osascript -e 'display dialog "V6.33 preview installed on redesign-preview. Current content, sponsors, leadership, updates and media were preserved. Your emergency backup is on the Desktop. Review in GitHub Desktop before committing." buttons {"OK"} default button "OK"'

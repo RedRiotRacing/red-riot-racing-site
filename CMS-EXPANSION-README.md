@@ -1,13 +1,5 @@
-# Red Riot Racing V6.22 — V6.5 Layout Restoration
+# Red Riot Racing V6.33 — Leadership position visibility
 
-The fourth story row on the About page has been restored directly from **V6.5**:
+New **Leadership — Show or hide positions** editor in Pages CMS. Each of the 13 standard leadership roles has an independent boolean switch. Set a role to false to remove its card from the public Leadership page; toggle true to restore the same position and existing data. All roles default to visible. The underlying leadership records are never deleted. An optional `visible` flag is also recognized for additional nonstandard roles. Empty sections are hidden where appropriate.
 
-- **BY McPHERSON / COLLEGE.** heading occupies the left column with the original V6.5 typography and spacing.
-- **04 / OUR FOUNDATION** and the supplied paragraph occupy the right column, unchanged.
-- The official white McPherson College logo appears **centered beneath the paragraph in that right column**, linked to the college website.
-- The first three Rs and all other pages/content are unchanged.
-- The consolidated README and version notes remain in the root of the ZIP.
-
-Use the included `INSTALL-V5-PREVIEW.command` on the `redesign-preview` branch. It preserves your current repository CMS data and uploaded media.
-
-V6.22: Official McPherson College logo moved below the fourth story row, centered across the full page width; original V6.5 heading and paragraph columns unchanged.
+The safe-swap installer preserves existing JSON files, initializes the new visibility JSON only if absent, and appends the new CMS collection to the repository's existing `.pages.yml` instead of overwriting it. No videos are included.
