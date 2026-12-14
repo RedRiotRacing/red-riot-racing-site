@@ -1,17 +1,5 @@
-# Red Riot Racing V6.29 — Homepage hero correction
+# Red Riot Racing V6.33 — Leadership position visibility
 
-Changes from V6.28:
-- Homepage hero background is true black `#000000`, including its inset brand panel.
-- The dark red top strip `#3B0B00` and all other backgrounds, text, accent colors, layouts, images and CMS content remain unchanged.
-- HTML asset query versions updated to `v=6.29` to avoid stale caching.
+New **Leadership — Show or hide positions** editor in Pages CMS. Each of the 13 standard leadership roles has an independent boolean switch. Set a role to false to remove its card from the public Leadership page; toggle true to restore the same position and existing data. All roles default to visible. The underlying leadership records are never deleted. An optional `visible` flag is also recognized for additional nonstandard roles. Empty sections are hidden where appropriate.
 
-Install using `INSTALL-V5-PREVIEW.command` on `redesign-preview`. The installer backs up the repository and preserves current data and media.
-
-## V6.30 colors
-All site black (`#180B00`) is replaced with true black (`#000000`). Other dark neutral backgrounds and gradients have been made true black. McPherson Dark Red (`#3B0B00`) stays unchanged, as do McPherson Red (`#A70000`), all logos, CMS and page layout.
-
-## V6.31 restrained dark-red accents
-- Site-wide true-black surfaces remain `#000000`.
-- Official McPherson Dark Red `#3B0B00` adds a 9px bottom stripe on inner page heroes, note-panel backgrounds, and a soft wash on selected roadmap, leadership and merchandise headings.
-- No added gradients on the homepage hero, major page backgrounds, navigation or footer.
-- No changes to the primary red `#A70000`, original official logos, content, layouts, or CMS data.
+The safe-swap installer preserves existing JSON files, initializes the new visibility JSON only if absent, and appends the new CMS collection to the repository's existing `.pages.yml` instead of overwriting it. No videos are included.

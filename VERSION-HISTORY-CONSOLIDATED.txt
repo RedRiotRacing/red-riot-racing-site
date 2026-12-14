@@ -315,3 +315,6 @@ V6.30: Converted site black and dark neutral fills to true black #000000. McPher
 
 === V6.31 ===
 Added selected dark-red accent details on interior pages; preserved true-black base and site layout.
+
+
+V6.33 — Optional leadership visibility by position through Pages CMS; hides unfilled roles without deleting roster content.

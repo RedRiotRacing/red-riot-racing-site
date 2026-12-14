@@ -1,0 +1,15 @@
+{
+  "president": true,
+  "vice_president": true,
+  "chassis_and_suspension_lead": true,
+  "powertrain_lead": true,
+  "electrical_lead": true,
+  "manufacturing_and_fabrication_lead": true,
+  "vehicle_dynamics_lead": true,
+  "design_and_cad_lead": true,
+  "safety_and_technical_inspection_lead": true,
+  "head_of_business": true,
+  "social_media_lead": true,
+  "sponsorship_lead": true,
+  "budget_lead": true
+}

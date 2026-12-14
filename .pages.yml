@@ -102,6 +102,10 @@ content:
   - name: order
     label: Display order
     type: number
+  - name: visible
+    label: Display this additional roster entry
+    type: boolean
+    default: true
 - name: sponsors
   label: Sponsors
   type: file
@@ -690,3 +694,62 @@ content:
   - name: by_mcpherson_college
     label: By McPherson College — Our foundation
     type: text
+
+- name: leadership_visibility
+  label: Leadership — Show or hide positions
+  type: file
+  path: red-riot-racing/data/leadership-visibility.json
+  format: json
+  fields:
+  - name: president
+    label: Show President
+    type: boolean
+    default: true
+  - name: vice_president
+    label: Show Vice President
+    type: boolean
+    default: true
+  - name: chassis_and_suspension_lead
+    label: Show Chassis and Suspension Lead
+    type: boolean
+    default: true
+  - name: powertrain_lead
+    label: Show Powertrain Lead
+    type: boolean
+    default: true
+  - name: electrical_lead
+    label: Show Electrical Lead
+    type: boolean
+    default: true
+  - name: manufacturing_and_fabrication_lead
+    label: Show Manufacturing and Fabrication Lead
+    type: boolean
+    default: true
+  - name: vehicle_dynamics_lead
+    label: Show Vehicle Dynamics Lead
+    type: boolean
+    default: true
+  - name: design_and_cad_lead
+    label: Show Design and CAD Lead
+    type: boolean
+    default: true
+  - name: safety_and_technical_inspection_lead
+    label: Show Safety and Technical Inspection Lead
+    type: boolean
+    default: true
+  - name: head_of_business
+    label: Show Head of Business
+    type: boolean
+    default: true
+  - name: social_media_lead
+    label: Show Social Media Lead
+    type: boolean
+    default: true
+  - name: sponsorship_lead
+    label: Show Sponsorship Lead
+    type: boolean
+    default: true
+  - name: budget_lead
+    label: Show Budget Lead
+    type: boolean
+    default: true
